@@ -25,6 +25,7 @@ export function BlogPost() {
     <article>
       <Link
         to="/blog"
+        data-sound="navigation.backward"
         className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
       >
         <ArrowLeft className="size-4" /> all posts

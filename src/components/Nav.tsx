@@ -1,6 +1,7 @@
 import { useEffect, useState, type MouseEvent } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ThemeToggle } from "./ThemeToggle";
+import { SoundToggle } from "./Sounds";
 
 const items = [
   { id: "about", label: "about" },
@@ -52,6 +53,7 @@ export function Nav() {
         ))}
         <span className="mx-0.5 h-4 w-px min-[400px]:mx-1 bg-border" aria-hidden="true" />
         <ThemeToggle />
+        <SoundToggle />
       </div>
     </nav>
   );
