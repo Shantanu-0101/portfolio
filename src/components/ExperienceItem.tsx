@@ -24,6 +24,7 @@ export function ExperienceItem({ item }: { item: Experience }) {
             type="button"
             onClick={() => setOpen(!open)}
             aria-expanded={open}
+            data-sound={open ? "overlay.collapse" : "overlay.expand"}
             className="mt-2 inline-flex items-center gap-1 text-xs text-muted-foreground transition-colors hover:text-foreground"
           >
             {open ? "less" : "more"}

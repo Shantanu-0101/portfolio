@@ -37,6 +37,7 @@ export function Home() {
         <a
           href={profile.resume}
           download
+          data-sound="interaction.confirm"
           className="mt-6 inline-flex items-center gap-2 rounded-lg bg-foreground px-4 py-2 text-sm font-medium text-background transition-opacity hover:opacity-85"
         >
           <FileText className="size-4" />
